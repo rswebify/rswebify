@@ -1,0 +1,6 @@
+{
+  "name": "RS Webify",
+  "description": "Official corporate digital marketing & full-stack web development agency website for RS Webify Pvt. Ltd. Features dynamic plans, cost calculators, custom marketing portfolios, and integrated Gemini AI chatbot & asset generation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
